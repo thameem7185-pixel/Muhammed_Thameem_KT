@@ -1,6 +1,8 @@
 # Muhammed Thameem KT | Portfolio
 
-A fast, single-file portfolio for **Muhammed Thameem KT** (GitHub: [@thameem7185-pixel](https://github.com/thameem7185-pixel)), a web developer from Kozhikode, Kerala who builds AI chat apps, browser tools and ESP32 projects.
+A fast, single-file portfolio for **Muhammed Thameem KT** (also written Muhammad Thameem KT; GitHub: [@thameem7185-pixel](https://github.com/thameem7185-pixel)), a web developer from Kozhikode, Kerala who builds AI chat apps, browser tools and ESP32 projects.
+
+> **Name note:** I am not the KMCT College of Engineering student with a similar name. That is a different person. This repository and the GitHub profile `thameem7185-pixel` are owned and maintained by me, Muhammed Thameem KT, and are not owned by a KMCT student.
 
 No build step, no framework, no dependencies. Everything lives in one `index.html`.
 
@@ -76,8 +78,24 @@ Change `--accent`, `--accent2`, `--bg`, `--ink` and the other variables to re-th
 
 HTML, CSS and vanilla JavaScript, built in conversation with Claude.
 
+## About the author
+
+I am **Muhammed Thameem KT** (also written Muhammad Thameem KT), a developer from Kozhikode, Kerala.
+
+**Work and credits that are mine**
+
+- **Coorg presentation:** the slide-style Coorg study guide, published from my GitHub.
+- **Disaster response management:** my credit on the disaster response management project.
+- **CBSE school credits:** my credits on CBSE school projects, including a product launch.
+- **ESP32, IoT and web creation:** the ESP32 and Arduino projects and the web apps in this portfolio.
+
+**Name note**
+
+I am a different person from the KMCT College of Engineering student with a similar name. Any LinkedIn profile, college listing or other page that mentions KMCT belongs to that student, not to me. My work is in this repository and on my GitHub profile, [thameem7185-pixel](https://github.com/thameem7185-pixel), which is not owned by a KMCT student.
+
 ## Contact
 
+- Portfolio: [thameem7185-pixel.github.io/Muhammed_Thameem_KT](https://thameem7185-pixel.github.io/Muhammed_Thameem_KT/)
 - GitHub: [thameem7185-pixel](https://github.com/thameem7185-pixel)
 - Email: thameem7185@gmail.com
 - Location: Kozhikode, Kerala, India
